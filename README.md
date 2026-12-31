@@ -7,15 +7,15 @@
 
 ### 👷 Currently working on: 
 
+- [mansoorbarri/RadarThing](https://github.com/mansoorbarri/RadarThing) - A radar for GeoFS
 - [mansoorbarri/MansoorBarri](https://github.com/mansoorbarri/MansoorBarri) - Github Profile | README
 - [mansoorbarri/Dangler](https://github.com/mansoorbarri/Dangler) - An app to help me find a degree apprenticeship &lt;3
-- [mansoorbarri/radar-sse](https://github.com/mansoorbarri/radar-sse) - 
 
 ### 🔨 Recent Pull Requests
 
+- [Stop dashboard and pilot stats queries timing out](https://github.com/mansoorbarri/RadarThing/pull/87) on [mansoorbarri/RadarThing](https://github.com/mansoorbarri/RadarThing)
+- [Link GeoFS v4 sessions to RadarThing accounts for pilot identity](https://github.com/mansoorbarri/RadarThing/pull/86) on [mansoorbarri/RadarThing](https://github.com/mansoorbarri/RadarThing)
 - [Hide the panel entirely on desktop](https://github.com/mansoorbarri/RadarThing/pull/83) on [mansoorbarri/RadarThing](https://github.com/mansoorbarri/RadarThing)
-- [Admin &#34;Event live&#34; switch: free pilots can only start flights during events](https://github.com/mansoorbarri/RadarThing/pull/82) on [mansoorbarri/RadarThing](https://github.com/mansoorbarri/RadarThing)
-- [Security: fix 7 audit findings (PII exposure, paywall bypass, API abuse)](https://github.com/mansoorbarri/RadarThing/pull/81) on [mansoorbarri/RadarThing](https://github.com/mansoorbarri/RadarThing)
 
 ### 📰 Recent Post
 
